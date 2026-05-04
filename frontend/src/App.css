@@ -329,12 +329,18 @@ footer .content div ul {
   display: flex;
   flex-direction: column;
   gap: 10px;
+  list-style: none;
+  padding: 0;
 }
-footer .content div ul a {
+footer .content div ul li {
+  line-height: 1.5;
+}
+footer .content div ul li a {
   color: gray;
   text-decoration: none;
+  display: inline-block;
 }
-footer .content div ul a:hover {
+footer .content div ul li a:hover {
   color: #8570ed;
   transition: 0.3s;
 }

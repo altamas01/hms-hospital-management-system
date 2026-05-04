@@ -48,9 +48,21 @@ const Footer = () => {
           <div>
             <h4>Quick Links</h4>
             <ul>
-              <Link to={"/"}>Home</Link>
-              <Link to={"/appointment"}>Appointment</Link>
-              <Link to={"/about"}>About</Link>
+              <li>
+                <Link to="/" onClick={() => window.scrollTo(0, 0)}>
+                  Home
+                </Link>
+              </li>
+              <li>
+                <Link to="/appointment" onClick={() => window.scrollTo(0, 0)}>
+                  Appointment
+                </Link>
+              </li>
+              <li>
+                <Link to="/about" onClick={() => window.scrollTo(0, 0)}>
+                  About
+                </Link>
+              </li>
             </ul>
           </div>
           <div>
@@ -68,7 +80,7 @@ const Footer = () => {
             <h4>Contact</h4>
             <div>
               <FaPhone />
-              <span>999-999-9999</span>
+              <span>947-092-0192</span>
             </div>
             <div>
               <MdEmail />
@@ -76,7 +88,7 @@ const Footer = () => {
             </div>
             <div>
               <FaLocationArrow />
-              <span>Karachi, Pakistan</span>
+              <span>Jharkhand , India</span>
             </div>
           </div>
         </div>

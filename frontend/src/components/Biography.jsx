@@ -11,26 +11,25 @@ const Biography = ({imageUrl}) => {
           <p>Biography</p>
           <h3>Who We Are</h3>
           <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus
-            blanditiis sequi aperiam. Debitis fugiat harum ex maxime illo
-            consequatur mollitia voluptatem omnis nihil nesciunt beatae esse
-            ipsam, sapiente totam aspernatur porro ducimus aperiam nisi. Ex
-            magnam voluptatum consectetur reprehenderit fugiat recusandae aut
-            similique illum natus velit, praesentium nostrum nesciunt. Deleniti,
-            nesciunt laboriosam totam iusto!
+            Our team is dedicated to building a user-friendly hospital management
+            platform that helps patients, doctors, and administrators connect
+            more efficiently. We focus on clean design, clear workflows, and
+            reliable data handling so every visit and appointment runs smoothly.
           </p>
-          <p>We are all in 2024!</p>
-          <p>We are working on a MERN STACK PROJECT.</p>
           <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores
-            assumenda exercitationem accusamus sit repellendus quo optio dolorum
-            corporis corrupti. Quas similique vel minima veniam tenetur
-            obcaecati atque magni suscipit laboriosam! Veniam vitae minus nihil
-            cupiditate natus provident. Ex illum quasi pariatur odit nisi
-            voluptas illo qui ipsum mollitia. Libero, assumenda?
+            This application is designed to make appointment booking simple,
+            streamline medical records access, and support secure messaging
+            between care providers and patients.
           </p>
-          <p>Lorem ipsum dolor sit amet!</p>
-          <p>Coding is fun!</p>
+          <p>
+            With a modern MERN stack foundation, we combine React front-end
+            responsiveness with fast, scalable backend services to provide a
+            dependable experience for healthcare teams.
+          </p>
+          <p>
+            Our goal is to help healthcare professionals spend less time on
+            paperwork and more time focusing on patient care.
+          </p>
         </div>
       </div>
     </>
